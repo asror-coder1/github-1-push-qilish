@@ -1,0 +1,273 @@
+:root {
+  --button-color: #09f3d3;
+  --light-color: #d4f1832b;
+  --text-color: #f71221;
+  --bg-color: #e6f116;
+}
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+}
+/* header - start */
+.header {
+  padding: 18px 0;
+}
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+.header__wrapper {
+  display: flex;
+  align-items: center;
+}
+
+.header__menu {
+  display: flex;
+  gap: 32px;
+  margin-left: auto;
+}
+
+.header__link {
+  color: var(--text-color);
+}
+.header__btn {
+  background-color: var(--button-color);
+  color: var(--bg-color);
+  width: 159px;
+  height: 40px;
+  border-radius: 5px;
+  padding: 8px 16px;
+  margin-left: 20px;
+  border: none;
+}
+
+/* header - end */
+
+/* herro - start */
+.hero {
+  width: 100%;
+  padding: 95px 0;
+  background-color: var(--light-color);
+}
+
+.hero .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 10%;
+  gap: 100px;
+}
+
+.hero_string {
+  max-width: 520px;
+}
+
+.hero_string h2 {
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.hero_string p {
+  line-height: 1.5;
+  margin-bottom: 25px;
+  color: #5f5f5f;
+}
+
+.hero_action {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.hero_btn {
+  background-color: var(--button-color);
+  color: white;
+  padding: 12px 24px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.hero_img {
+  max-width: 100px;
+  height: auto;
+}
+
+.hero_media img {
+  max-width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+/* herro - end  */
+
+/* Xizmatlar - start */
+.herro__xizmatlar {
+  color: var(--text-color);
+}
+
+.xizmatlar {
+  text-align: center;
+}
+.herro__num {
+  text-align: center;
+}
+.herro__list-svg {
+  display: block;
+  margin: 30px auto 0 auto;
+  max-width: 100%;
+  height: auto;
+}
+
+.center {
+  text-align: center;
+}
+
+.herro__actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin-top: 30px;
+}
+
+.header__btn {
+  padding: 12px 24px;
+  background-color: var(--button-color);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.telegram_link {
+  color: var(--button-color);
+  text-decoration: underline;
+  font-weight: bold;
+  padding: 12px 24px;
+  border: 1px solid var(--button-color);
+  border-radius: 6px;
+  border: none;
+}
+
+/* Xizmatlat - end */
+
+/* Biz qanday ishlaymiz?- start  */
+
+.qanday__ishlaymiz {
+  margin-left: auto;
+}
+
+.num__ishlaymiz {
+  text-align: center;
+}
+
+/* Biz qanday ishlaymiz?- end  */
+
+/* footer */
+.order-section {
+  background-color: var(--button-color);
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.order-section h2 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #fff;
+}
+
+.order-section p {
+  color: #f0f0f0;
+  max-width: 600px;
+  margin: 0 auto 40px;
+  line-height: 1.6;
+}
+
+.order-form {
+  background-color: white;
+  display: inline-block;
+  padding: 30px;
+  border-radius: 8px;
+  max-width: 300px;
+  width: 100%;
+}
+
+.order-form input,
+.order-form select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: none;
+  background-color: var(--bg-color);
+  border-radius: 5px;
+}
+
+.order-form button {
+  background-color: var(--button-color);
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+footer {
+  background-color: #1a1a1a;
+  color: white;
+  padding: 50px 0;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.footer-column {
+  flex: 1 1 250px;
+}
+
+.footer-column h4 {
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.footer-column p,
+.footer-column a {
+  color: #ccc;
+  text-decoration: none;
+  line-height: 1.6;
+  display: block;
+}
+
+.footer-column a:hover {
+  color: #fff;
+}
+
+.footer-column img {
+  width: 16px;
+  height: 16px;
+  vertical-align: middle;
+  margin-right: 8px;
+}
+
+/* footer */
